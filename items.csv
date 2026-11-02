@@ -1,5 +1,6 @@
 Coin, 1, , 
 Starfield Wand, 40000, , Hitlist
+Ingot Wand, 40000, , Hitlist
 Fae Gemstone, 40000, , Hitlist
 High Gemstone, 40000, , Hitlist
 Harvesters Pitchfork, 40000, , Hitlist
@@ -7,10 +8,18 @@ Legendary Scroll, 40000, , Hitlist
 Epic Scroll, 40000, , Hitlist
 Anomalous Wand, 40000, , Hitlist
 Wizards Pendant, 20000, , Hitlist
+Mithril Ingot, 10000, , Hitlist
+Carnite Ingot, 10000, , Hitlist
+Mithril Nugget, 2000, , Hitlist
+Carnite Nugget, 2000, , Hitlist
+Silver Nugget, 2000, , Hitlist
+Gold Nugget, 2000, , Hitlist
+Metal Scraps, 1000, , Hitlist
+Beast Fang, 2000, ,Hitlist
 Vault Key, 1000, ,Misc
+Ruins Key, 1000, ,Misc
 Herbal Paste, 1000, ,Misc
 Humanoid Skull, 1000, ,Misc
-Beast Fang, 1000, ,Misc
 Scroll Pack, 5000, ,Misc
 Jewelry Box, 5000, ,Misc
 Berserker Potion, 5000, ,Misc
@@ -45,11 +54,9 @@ Stained Glass Shards, 5000, 5, Uncommon Transformation
 Fragmented Geode, 5000, 5, Uncommon Transformation
 Glittering Swarf, 5000, 5, Uncommon Transformation
 Collar Charm, 5000, 5, Uncommon Transformation
-False Leopard Charm, 10000, 5, Rare Transformation
 Tapestry Wand, 10000, 5, Rare Transformation
 Tabard Wand, 10000, 5, Rare Transformation
 Gilt Wand, 10000, 5, Rare Transformation
-Blanched Charm, 10000, 5, Rare Transformation
 Furled Pennant, 10000, 5, Rare Transformation
 Signet Ring, 10000, 5, Rare Transformation
 Vellum Wand, 10000, 5, Rare Transformation
